@@ -1,0 +1,16 @@
+{
+  "name": "Go Stonks",
+  "slug": "go-stonks",
+  "identifier": "dev.margbug.candle",
+  "version": "0.20.1",
+  "out": "../outputs",
+  "icon": "assets/icon-macos.png",
+  "resources": [
+    "../LICENSE",
+    "../licenses"
+  ],
+  "linux": {
+    "webview": false,
+    "formats": []
+  }
+}

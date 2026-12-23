@@ -1,0 +1,32 @@
+.alma-snapshots
+outputs/
+*.exe
+.DS_Store
+work/candle
+
+OpenBar-build.*/
+Go-Stonks-build.*/
+/work/Go Stonks
+/work/go-stonks
+
+# Local app data and developer credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.token
+*.log
+*.prof
+*.test
+settings.json
+baht-rates.json
+window-state.json
+accounts.json
+credentials.json
+secrets.json
+chat.json
+/work/zz_*_test.go
+/work/OpenBar
+/work/openbar
