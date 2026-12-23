@@ -22,7 +22,7 @@
 
 [Go Stonks 0.20.1 · รุ่นทดลอง 2](https://github.com/BrThanasak/Go-Stonks/releases/tag/v0.20.1-preview.2) · [ไฟล์ตรวจสอบ SHA-256](https://github.com/BrThanasak/Go-Stonks/releases/download/v0.20.1-preview.2/SHA256SUMS.txt)
 
-ลงชื่อเข้าใช้ GitHub ด้วยบัญชีที่มีสิทธิ์เข้าถึงโปรเจกต์ส่วนตัวนี้ แล้วเลือกไฟล์ให้ตรงกับชิปของเครื่อง
+เลือกไฟล์ให้ตรงกับชิปของเครื่อง
 
 | ระบบ | ไฟล์ | หลังแตกไฟล์ |
 | --- | --- | --- |

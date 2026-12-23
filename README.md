@@ -22,7 +22,7 @@ Native desktop charts for macOS, Windows and Linux. Read the chart in its origin
 
 [Go Stonks 0.20.1 · Preview 2](https://github.com/BrThanasak/Go-Stonks/releases/tag/v0.20.1-preview.2) · [SHA-256 checksums](https://github.com/BrThanasak/Go-Stonks/releases/download/v0.20.1-preview.2/SHA256SUMS.txt)
 
-Sign in to GitHub with access to this private repository. Choose the package for your processor.
+Choose the package for your processor.
 
 | Platform | Download | After extracting |
 | --- | --- | --- |
